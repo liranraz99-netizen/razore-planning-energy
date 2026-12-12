@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://liranraz99-netizen.github.io/razore-planning-energy/sitemap.xml
