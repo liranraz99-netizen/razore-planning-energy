@@ -340,3 +340,4 @@ ul.dash{list-style:none;padding:0}ul.dash li{position:relative;padding-inline-st
 .trust-line svg{display:inline-block;vertical-align:-.15em;margin-inline-end:.35rem}
 .brand small{max-width:none;white-space:nowrap}
 @media (max-width:640px){.gb-desc{display:none}.brand small{white-space:normal}}
+.figure img.vposter-v{max-width:300px}
