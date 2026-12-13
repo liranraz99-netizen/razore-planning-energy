@@ -341,3 +341,5 @@ ul.dash{list-style:none;padding:0}ul.dash li{position:relative;padding-inline-st
 .brand small{max-width:none;white-space:nowrap}
 @media (max-width:640px){.gb-desc{display:none}.brand small{white-space:normal}}
 .figure img.vposter-v{max-width:300px}
+
+.rz-logo{width:36px!important;height:36px!important;max-width:none!important;flex:none;display:inline-block;vertical-align:middle;margin-inline-end:8px;border-radius:9px}
