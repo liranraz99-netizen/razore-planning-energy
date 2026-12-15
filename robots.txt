@@ -12,4 +12,4 @@ User-agent: Google-Extended
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://liranraz99-netizen.github.io/razore-planning-energy/sitemap.xml
+Sitemap: https://planning-energy.com/sitemap.xml

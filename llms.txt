@@ -5,38 +5,38 @@
 האתר שייך לקבוצת רזאור · ויטל הררי (רזאור הנדסה וייעוץ בע״מ). הליווי המקצועי בהובלת ד״ר לירן רז.
 טלפון: 03-6022210 · דוא״ל: info@razore.co.il
 
-- [דף הבית](https://liranraz99-netizen.github.io/razore-planning-energy/): סקר אנרגיה לתב״ע, לתוכנית עיצוב ולהיתר בנייה: עמידה בדרישות הוועדה, חובת PV 2025, תקנה 24 וטעינה, והכנות לעתיד. 03-6022210.
+- [דף הבית](https://planning-energy.com/): סקר אנרגיה לתב״ע, לתוכנית עיצוב ולהיתר בנייה: עמידה בדרישות הוועדה, חובת PV 2025, תקנה 24 וטעינה, והכנות לעתיד. 03-6022210.
 
 ## עמודים עיקריים
 
-- [סקר אנרגיה לתב״ע](https://liranraz99-netizen.github.io/razore-planning-energy/services/energy-survey-tba.html): סקר אנרגיה ודוח ניהול אנרגיה לתב״ע: פוטנציאל ייצור, התייעלות, הכנות לעתיד והוראות מוצעות לתקנון. הצעת מחיר במענה מהיר בימי העבודה.
-- [סקר אנרגיה לתוכנית עיצוב](https://liranraz99-netizen.github.io/razore-planning-energy/services/energy-survey-design-plan.html): סקר אנרגיה לתוכנית עיצוב: עדכון לפי הבינוי המפורט, הצללות, חלופות מעטפת ומערכות, ושילוב עם מיקרו־אקלים. בהובלת ד״ר לירן רז.
-- [סקר אנרגיה להיתר בנייה](https://liranraz99-netizen.github.io/razore-planning-energy/services/energy-survey-permit.html): סקר אנרגיה להיתר בנייה: עמידה בחובת ה־PV מ־2025, תקנה 24, תשתית טעינה ודירוג אנרגטי, לפי תיק המידע. הצעת מחיר במענה מהיר בימי העבודה.
-- [ליווי יזמים 360°](https://liranraz99-netizen.github.io/razore-planning-energy/services/developers-360.html): ליווי מלא ליזמים: סקר אנרגיה, בנייה ירוקה, מיקרו־אקלים, דירוג אנרגטי ובידוד תרמי בצוות אחד, מהתב״ע ועד תעודת הגמר.
-- [בנייה ירוקה ואנרגיה](https://liranraz99-netizen.github.io/razore-planning-energy/services/green-building.html): בנייה ירוקה לפי ת״י 5281 יחד עם סקר האנרגיה: אותם נתונים, אותו מודל ובלי סתירות. עמידה בתקנות 2020 ובמדיניות העירונית.
-- [הכנות לעתיד: תשתיות ושרוולים](https://liranraz99-netizen.github.io/razore-planning-energy/future-ready.html): ניתוח מצב קיים והכנת הבניין לעתיד: תשתיות חשמל, שרוולים, גג, PV, אגירה וטעינה. מה מכינים בתכנון, ולמה זה זול עכשיו ויקר אחר כך.
-- [כל השירותים](https://liranraz99-netizen.github.io/razore-planning-energy/services/): סקר אנרגיה לתב״ע, לתוכנית עיצוב ולהיתר בנייה, ליווי יזמים 360° ובנייה ירוקה. בהובלת ד״ר לירן רז, בכל הארץ.
-- [המסגרת הרגולטורית](https://liranraz99-netizen.github.io/razore-planning-energy/regulation/): המסגרת המלאה: תקנות בנייה בת־קיימה, חובת PV מ־2025, תקנה 24, טעינה לרכב חשמלי, ת״י 5281, 5282 ו־1045, עם קישורים למקור הרשמי.
-- [חובת מערכת סולארית 2025](https://liranraz99-netizen.github.io/razore-planning-energy/regulation/pv-obligation-2025.html): מי חייב להתקין מערכת פוטו־וולטאית מ־11.12.2025, מה ההספק הנדרש, מי חייב רק בהכנות, ומתי המהנדס רשאי לפטור. לפי נוסח התקנות.
-- [תקנה 24: חימום מים](https://liranraz99-netizen.github.io/razore-planning-energy/regulation/regulation-24-hot-water.html): תקנה 24 לתקנות התכנון והבנייה (תברואה), התש״ף־2019: מערכת לחימום מים בבנייני מגורים ומערכת נוספת לייצור אנרגיה. מה נדרש ואיך מוכיחים.
-- [טעינה לרכב חשמלי](https://liranraz99-netizen.github.io/razore-planning-energy/regulation/ev-charging.html): תקנות התכנון והבנייה (התקנת מקומות חניה) (תיקון), התשפ״ב־2022: לוחות, הזנה ל־20% מהחניות ושרוולים לכל חניה, והדרישות הנוספות בערים.
-- [ת״י 5282 דירוג אנרגטי](https://liranraz99-netizen.github.io/razore-planning-energy/regulation/is-5282.html): ת״י 5282 לדירוג בניינים לפי צריכת אנרגיה: חלק 1 מגורים וחלק 2 משרדים, דרישות דירוג מזערי בערים, והקשר לסקר האנרגיה.
-- [ת״י 1045 בידוד תרמי](https://liranraz99-netizen.github.io/razore-planning-energy/regulation/is-1045.html): ת״י 1045 לבידוד תרמי של בניינים: אזורי אקלים, נספח בידוד תרמי לתוכנית ולהיתר, והקשר בין המעטפת לדירוג ולצריכה.
-- [ת״י 5281 בנייה ירוקה](https://liranraz99-netizen.github.io/razore-planning-energy/regulation/is-5281.html): ת״י 5281 לבנייה בת־קיימה: דרגות הכוכבים, פרק האנרגיה והקשר לת״י 5282, ואיך סקר האנרגיה תומך בניקוד ובעמידה בתקנות.
-- [מערכות האנרגיה](https://liranraz99-netizen.github.io/razore-planning-energy/systems/): מעטפת, זיגוג, מיזוג, מים חמים, PV בגג ובחזית, אגירה, תאורה, מעליות, אוורור, חניונים, טעינה, BMS ותכנון ביו־אקלימי.
-- [ההליך המלא](https://liranraz99-netizen.github.io/razore-planning-energy/process/): ההליך המלא של סקר אנרגיה בתכנון ובבנייה: מה נדרש בתב״ע, בתוכנית העיצוב, בהיתר ובאכלוס, וטעויות נפוצות בכל שלב.
-- [שלב התב״ע](https://liranraz99-netizen.github.io/razore-planning-energy/process/tba-stage.html): שלב התב״ע: הסקר שקובע את הכללים. מה קורה בשלב, מה הסקר כולל וטעויות נפוצות.
-- [שלב תוכנית העיצוב](https://liranraz99-netizen.github.io/razore-planning-energy/process/design-plan-stage.html): שלב תוכנית העיצוב: מהעקרונות לפרטים. מה קורה בשלב, מה הסקר כולל וטעויות נפוצות.
-- [שלב ההיתר](https://liranraz99-netizen.github.io/razore-planning-energy/process/permit-stage.html): שלב ההיתר: כל דרישה, עם הוכחה. מה קורה בשלב, מה הסקר כולל וטעויות נפוצות.
-- [שלב האכלוס](https://liranraz99-netizen.github.io/razore-planning-energy/process/occupancy-stage.html): שלב הגמר והאכלוס: לבדוק שמה שתוכנן נבנה. מה קורה בשלב, מה הסקר כולל וטעויות נפוצות.
-- [שאלות נפוצות](https://liranraz99-netizen.github.io/razore-planning-energy/faq.html): 20 שאלות ותשובות: מי דורש סקר אנרגיה, מה ההבדל בין הכנה להתקנה, חובת PV, אגירה, פטורים, מחיר וזמנים.
-- [לפי עיר](https://liranraz99-netizen.github.io/razore-planning-energy/cities/): דרישות סקר אנרגיה בתל אביב, ראשון לציון, רמת גן, ירושלים, חיפה, פתח תקווה, חולון ועוד, לפי מסמכים רשמיים בלבד.
-- [האם נדרש סקר אנרגיה?](https://liranraz99-netizen.github.io/razore-planning-energy/tools/is-survey-required.html): שאלון קצר: שלב, שימוש, שטח גג, חניות ועיר. מקבלים רשימה של הדרישות שכנראה חלות על הפרויקט, עם קישורים למקור.
-- [צ׳קליסט מסמכים לפי עיר](https://liranraz99-netizen.github.io/razore-planning-energy/tools/city-checklist.html): מה להכין לפני סקר אנרגיה: רשימת מסמכים כללית, והמסמכים הרשמיים של כל עיר: תל אביב, ראשון לציון, רמת גן, ירושלים ועוד.
-- [לפי סוג פרויקט](https://liranraz99-netizen.github.io/razore-planning-energy/projects/): מה חל על כל סוג פרויקט: מגורים, התחדשות עירונית, תמ״א 38, משרדים, מבני ציבור, מסחר ובתי מלון.
+- [סקר אנרגיה לתב״ע](https://planning-energy.com/services/energy-survey-tba.html): סקר אנרגיה ודוח ניהול אנרגיה לתב״ע: פוטנציאל ייצור, התייעלות, הכנות לעתיד והוראות מוצעות לתקנון. הצעת מחיר במענה מהיר בימי העבודה.
+- [סקר אנרגיה לתוכנית עיצוב](https://planning-energy.com/services/energy-survey-design-plan.html): סקר אנרגיה לתוכנית עיצוב: עדכון לפי הבינוי המפורט, הצללות, חלופות מעטפת ומערכות, ושילוב עם מיקרו־אקלים. בהובלת ד״ר לירן רז.
+- [סקר אנרגיה להיתר בנייה](https://planning-energy.com/services/energy-survey-permit.html): סקר אנרגיה להיתר בנייה: עמידה בחובת ה־PV מ־2025, תקנה 24, תשתית טעינה ודירוג אנרגטי, לפי תיק המידע. הצעת מחיר במענה מהיר בימי העבודה.
+- [ליווי יזמים 360°](https://planning-energy.com/services/developers-360.html): ליווי מלא ליזמים: סקר אנרגיה, בנייה ירוקה, מיקרו־אקלים, דירוג אנרגטי ובידוד תרמי בצוות אחד, מהתב״ע ועד תעודת הגמר.
+- [בנייה ירוקה ואנרגיה](https://planning-energy.com/services/green-building.html): בנייה ירוקה לפי ת״י 5281 יחד עם סקר האנרגיה: אותם נתונים, אותו מודל ובלי סתירות. עמידה בתקנות 2020 ובמדיניות העירונית.
+- [הכנות לעתיד: תשתיות ושרוולים](https://planning-energy.com/future-ready.html): ניתוח מצב קיים והכנת הבניין לעתיד: תשתיות חשמל, שרוולים, גג, PV, אגירה וטעינה. מה מכינים בתכנון, ולמה זה זול עכשיו ויקר אחר כך.
+- [כל השירותים](https://planning-energy.com/services/): סקר אנרגיה לתב״ע, לתוכנית עיצוב ולהיתר בנייה, ליווי יזמים 360° ובנייה ירוקה. בהובלת ד״ר לירן רז, בכל הארץ.
+- [המסגרת הרגולטורית](https://planning-energy.com/regulation/): המסגרת המלאה: תקנות בנייה בת־קיימה, חובת PV מ־2025, תקנה 24, טעינה לרכב חשמלי, ת״י 5281, 5282 ו־1045, עם קישורים למקור הרשמי.
+- [חובת מערכת סולארית 2025](https://planning-energy.com/regulation/pv-obligation-2025.html): מי חייב להתקין מערכת פוטו־וולטאית מ־11.12.2025, מה ההספק הנדרש, מי חייב רק בהכנות, ומתי המהנדס רשאי לפטור. לפי נוסח התקנות.
+- [תקנה 24: חימום מים](https://planning-energy.com/regulation/regulation-24-hot-water.html): תקנה 24 לתקנות התכנון והבנייה (תברואה), התש״ף־2019: מערכת לחימום מים בבנייני מגורים ומערכת נוספת לייצור אנרגיה. מה נדרש ואיך מוכיחים.
+- [טעינה לרכב חשמלי](https://planning-energy.com/regulation/ev-charging.html): תקנות התכנון והבנייה (התקנת מקומות חניה) (תיקון), התשפ״ב־2022: לוחות, הזנה ל־20% מהחניות ושרוולים לכל חניה, והדרישות הנוספות בערים.
+- [ת״י 5282 דירוג אנרגטי](https://planning-energy.com/regulation/is-5282.html): ת״י 5282 לדירוג בניינים לפי צריכת אנרגיה: חלק 1 מגורים וחלק 2 משרדים, דרישות דירוג מזערי בערים, והקשר לסקר האנרגיה.
+- [ת״י 1045 בידוד תרמי](https://planning-energy.com/regulation/is-1045.html): ת״י 1045 לבידוד תרמי של בניינים: אזורי אקלים, נספח בידוד תרמי לתוכנית ולהיתר, והקשר בין המעטפת לדירוג ולצריכה.
+- [ת״י 5281 בנייה ירוקה](https://planning-energy.com/regulation/is-5281.html): ת״י 5281 לבנייה בת־קיימה: דרגות הכוכבים, פרק האנרגיה והקשר לת״י 5282, ואיך סקר האנרגיה תומך בניקוד ובעמידה בתקנות.
+- [מערכות האנרגיה](https://planning-energy.com/systems/): מעטפת, זיגוג, מיזוג, מים חמים, PV בגג ובחזית, אגירה, תאורה, מעליות, אוורור, חניונים, טעינה, BMS ותכנון ביו־אקלימי.
+- [ההליך המלא](https://planning-energy.com/process/): ההליך המלא של סקר אנרגיה בתכנון ובבנייה: מה נדרש בתב״ע, בתוכנית העיצוב, בהיתר ובאכלוס, וטעויות נפוצות בכל שלב.
+- [שלב התב״ע](https://planning-energy.com/process/tba-stage.html): שלב התב״ע: הסקר שקובע את הכללים. מה קורה בשלב, מה הסקר כולל וטעויות נפוצות.
+- [שלב תוכנית העיצוב](https://planning-energy.com/process/design-plan-stage.html): שלב תוכנית העיצוב: מהעקרונות לפרטים. מה קורה בשלב, מה הסקר כולל וטעויות נפוצות.
+- [שלב ההיתר](https://planning-energy.com/process/permit-stage.html): שלב ההיתר: כל דרישה, עם הוכחה. מה קורה בשלב, מה הסקר כולל וטעויות נפוצות.
+- [שלב האכלוס](https://planning-energy.com/process/occupancy-stage.html): שלב הגמר והאכלוס: לבדוק שמה שתוכנן נבנה. מה קורה בשלב, מה הסקר כולל וטעויות נפוצות.
+- [שאלות נפוצות](https://planning-energy.com/faq.html): 20 שאלות ותשובות: מי דורש סקר אנרגיה, מה ההבדל בין הכנה להתקנה, חובת PV, אגירה, פטורים, מחיר וזמנים.
+- [לפי עיר](https://planning-energy.com/cities/): דרישות סקר אנרגיה בתל אביב, ראשון לציון, רמת גן, ירושלים, חיפה, פתח תקווה, חולון ועוד, לפי מסמכים רשמיים בלבד.
+- [האם נדרש סקר אנרגיה?](https://planning-energy.com/tools/is-survey-required.html): שאלון קצר: שלב, שימוש, שטח גג, חניות ועיר. מקבלים רשימה של הדרישות שכנראה חלות על הפרויקט, עם קישורים למקור.
+- [צ׳קליסט מסמכים לפי עיר](https://planning-energy.com/tools/city-checklist.html): מה להכין לפני סקר אנרגיה: רשימת מסמכים כללית, והמסמכים הרשמיים של כל עיר: תל אביב, ראשון לציון, רמת גן, ירושלים ועוד.
+- [לפי סוג פרויקט](https://planning-energy.com/projects/): מה חל על כל סוג פרויקט: מגורים, התחדשות עירונית, תמ״א 38, משרדים, מבני ציבור, מסחר ובתי מלון.
 
 ## מידע נוסף
 
-- [מפת האתר](https://liranraz99-netizen.github.io/razore-planning-energy/sitemap.xml)
-- [הצהרת נגישות](https://liranraz99-netizen.github.io/razore-planning-energy/accessibility.html)
-- [מדיניות פרטיות](https://liranraz99-netizen.github.io/razore-planning-energy/privacy.html)
+- [מפת האתר](https://planning-energy.com/sitemap.xml)
+- [הצהרת נגישות](https://planning-energy.com/accessibility.html)
+- [מדיניות פרטיות](https://planning-energy.com/privacy.html)
